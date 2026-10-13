@@ -1,8 +1,22 @@
 # Installation
 
-## Run the shell from source
+## Download the alpha
 
-Install a current Rust toolchain, then run from the repository root:
+The [`v1.0.0-alpha.1` prerelease](https://github.com/Blazorde/terminal_rust/releases/tag/v1.0.0-alpha.1)
+contains the following unsigned packages:
+
+| Platform | Packages |
+| --- | --- |
+| Windows x86_64 | Portable ZIP and NSIS installer |
+| Linux x86_64 | Portable tarball, DEB and AppImage |
+| macOS | Build from source; native-tested bundle pending |
+
+Verify every download with the release's `SHA256SUMS.txt` before granting an
+operating-system exception.
+
+## Run from source
+
+Install a current Rust toolchain, clone the repository and run:
 
 ```bash
 cargo run
@@ -17,26 +31,15 @@ cargo run -- dashboard
 
 ## Launch the native desktop window
 
-Install the platform-specific Tauri prerequisites plus Node.js, then run:
+Install Node.js and the platform-specific Tauri prerequisites, then run:
 
 ```bash
 npm ci --prefix desktop
 npm run tauri --prefix desktop -- dev
 ```
 
-The second command opens the native application and its real PTY sessions.
-`npm run dev --prefix desktop` opens only a browser presentation preview and
-cannot execute shell commands.
+The second command opens the native application and real PTY sessions.
+`npm run dev --prefix desktop` is only a browser presentation preview.
 
-## Release archives
-
-Stable archives are published on [GitHub Releases](https://github.com/Blazorde/terminal_rust/releases).
-Verify downloads with `SHA256SUMS.txt`. Each archive includes the MIT license,
-third-party notices, changelog, README and default configuration. It also has a
-`desktop/` directory with an NSIS installer on Windows, `.deb` and `.AppImage`
-bundles on Linux, or a `.dmg` on macOS. These desktop bundles are currently
-unsigned; verify their checksum and origin before granting a one-time OS
-allowance.
-
-See the full [installation guide](https://github.com/Blazorde/terminal_rust/blob/develop/docs/install.md)
-for supported archive shapes, source prerequisites and current platform limits.
+See the full [installation guide](https://github.com/Blazorde/terminal_rust/blob/main/docs/install.md)
+for prerequisites, package contents and platform limitations.

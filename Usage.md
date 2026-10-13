@@ -14,16 +14,16 @@ Run `help` inside Terminal Rust for the authoritative command list.
 | `commands list` | Inspect configured user commands |
 | `exit`, `quit` | Close the session |
 
-The live dashboard refreshes once per second. Press `q`, `Escape` or `Ctrl+C`
-to leave it. Redirected output and terminals without sufficient capabilities
-receive a stable text snapshot.
+The dashboard refreshes once per second. Press `q`, `Escape` or `Ctrl+C` to
+leave it. Redirected output and limited terminals receive a stable text
+snapshot.
 
-`Tab` and `Shift+Tab` cycle completions. A dim history suggestion can be
-accepted with `Right Arrow` and hidden with `Left Arrow`.
+`Tab` and `Shift+Tab` cycle completions. Accept a dim history suggestion with
+`Right Arrow` and hide it with `Left Arrow`.
 
 Desktop sessions are isolated per tab. Use `Ctrl/Command+T` to create a tab,
-`Ctrl/Command+W` to close it, `Ctrl+Tab` to switch tabs and
-`Ctrl/Command+,` to open settings.
+`Ctrl/Command+W` to close it, `Ctrl+Tab` to switch tabs and `Ctrl/Command+,` to
+open settings.
 
-More detail: [dashboard](https://github.com/Blazorde/terminal_rust/blob/develop/docs/dashboard.md)
-and [completion](https://github.com/Blazorde/terminal_rust/blob/develop/docs/completion.md).
+More detail: [dashboard](https://github.com/Blazorde/terminal_rust/blob/main/docs/dashboard.md)
+and [completion](https://github.com/Blazorde/terminal_rust/blob/main/docs/completion.md).

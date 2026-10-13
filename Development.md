@@ -1,8 +1,13 @@
 # Development
 
-Create focused work from an up-to-date `develop` branch and open pull requests
-back into `develop`. The final release route is `develop` to `main` and requires
-explicit owner approval.
+Terminal Rust is open source under the MIT License. GitHub issues and pull
+requests are welcome when they follow the project documentation, stay focused,
+preserve Windows, macOS and Linux compatibility, include appropriate tests and
+document user-visible behavior. Security vulnerabilities must use the private
+process in `SECURITY.md` rather than a public issue.
+
+Create work from an up-to-date `develop` branch and open pull requests back
+into `develop`. Commits use English Conventional Commits.
 
 ```bash
 cargo fmt --all -- --check
@@ -13,28 +18,10 @@ npm run audit:ui --prefix desktop
 npm run build --prefix desktop
 ```
 
-Commits use English Conventional Commits. Public behavior changes include tests
-and documentation in the same pull request. A CI job that executes zero steps
-is infrastructure state, not validation evidence.
+Public behavior changes include tests and documentation in the same pull
+request. A CI job that executes zero steps is infrastructure state, not
+validation evidence.
 
-See [contributing](https://github.com/Blazorde/terminal_rust/blob/develop/docs/development/contributing.md),
-[testing](https://github.com/Blazorde/terminal_rust/blob/develop/docs/development/testing.md)
-and [workflow](https://github.com/Blazorde/terminal_rust/blob/develop/docs/workflows/README.md).
-
-## Synchronize this wiki
-
-The repository `wiki/` directory is the source of truth. Validate locally:
-
-```bash
-node scripts/sync-wiki.mjs --check
-```
-
-Publish after the corresponding repository PR is merged:
-
-```bash
-node scripts/sync-wiki.mjs --publish
-```
-
-The publisher clones the dedicated GitHub wiki repository into a temporary
-directory, replaces Markdown pages from the mirror, commits only when content
-changed, pushes, then removes the temporary checkout.
+See [contributing](https://github.com/Blazorde/terminal_rust/blob/main/docs/development/contributing.md),
+[testing](https://github.com/Blazorde/terminal_rust/blob/main/docs/development/testing.md)
+and [workflow](https://github.com/Blazorde/terminal_rust/blob/main/docs/workflows/README.md).
